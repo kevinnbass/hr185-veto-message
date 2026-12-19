@@ -1,0 +1,12 @@
+Outlet: Yahoo News
+Headline: Senate joins House in voting to override Trump's veto of Epstein transparency bill, making it law
+By: Dylan Stableford, Mike Bebernes
+Date: Updated Fri, December 18, 2026 at 3:33 PM UTC (as the page prints it)
+Address: https://www.yahoo.com/news/politics/article/trump-says-hell-veto-epstein-transparency-bill-again-and-again-as-it-returns-to-house-for-override-vote-140647847.html
+Read: 2026-12-19T02:22:28Z (Dec. 18, 2026, 8:22 PM US Central)
+sha256 of the whole saved copy: 56824b640de74b8676f57f1dd1403b31770433c80ead523d611ac63cfad23a7f
+
+Excerpts only: the passages this entry quotes, each with the sentence before and after it. The whole article is at the address above.
+
+Attorney General Todd Blanche told reporters that the Justice Department will challenge parts of the law in federal court.
+"There are parts of the statute that we're going to have to fight in court," Blanche said before the override votes were taken. "We have an obligation to not only defend the executive and defend the existing laws, but to comply with the Constitution."

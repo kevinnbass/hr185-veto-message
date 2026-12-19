@@ -1,0 +1,26 @@
+Posts on X that OVERRIDE.tsv quotes: each post's address, account, time and the words quoted, letter for letter. The full posts are at their addresses.
+
+address: https://x.com/Kalshi/status/2133585931496005990
+account: Kalshi (@Kalshi)
+time: 2026-12-17 15:31:40 UTC (Dec. 17, 2026, 9:31:40 AM CST)
+quoted words: President Trump says he will veto the Epstein Files Transparency Act II “again and again”
+
+address: https://x.com/RepJamesClyburn/status/2133741127857524817
+account: James E. Clyburn (@RepJamesClyburn)
+time: 2026-12-18 01:48 UTC (Dec. 17, 2026, 7:48 PM CST)
+quoted words: Trump's henchman-turned-AG is vowing to fight the law in court.
+
+address: https://x.com/RepRaskin/status/2133754525961879873
+account: Jamie Raskin (@RepRaskin)
+time: 2026-12-18 02:41 UTC (Dec. 17, 2026, 8:41 PM CST)
+quoted words: as we promptly did today in a vote of 415-5 in the House and 98-1 in the Senate—it became law.
+
+address: https://x.com/RepThomasMassie/status/2133880225779872145
+account: Thomas Massie (@RepThomasMassie)
+time: 2026-12-18 11:01 UTC (Dec. 18, 2026, 5:01 AM CST)
+quoted words: The enforcement mechanism they’re incorrectly calling unconstitutional was actually copied from the first bill Trump signed this term - The Laken Riley Act.
+
+address: https://x.com/RepThomasMassie/status/2134046618102194389
+account: Thomas Massie (@RepThomasMassie)
+time: 2026-12-18 22:02 UTC (Dec. 18, 2026, 4:02 PM CST)
+quoted words: Epstein Files Transparency Act II became Public Law 119-164 in spite of an attempted veto by President Donald Trump.

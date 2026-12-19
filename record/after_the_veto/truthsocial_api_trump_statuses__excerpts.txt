@@ -1,0 +1,23 @@
+The President's posts on Truth Social (@realDonaldTrump) that OVERRIDE.tsv quotes: 3 of the 20 posts in the saved list.
+Saved list: https://truthsocial.com/api/v1/accounts/107780257626128497/statuses?limit=40
+Read: 2026-12-19T02:23:02Z (Dec. 18, 2026, 8:23 PM US Central)
+sha256 of the whole saved list: 0d38718a8e99cd7490f782a4dc20e9fa9f298045e53cd6bf88957884b784a989
+Each post: its id, address, time (UTC and US Central) and full text (the post's HTML with its tags removed).
+
+id: 117801846129232633
+address: https://truthsocial.com/@realDonaldTrump/117801846129232633
+time: 2026-12-17T13:18:41.259Z UTC (Dec. 17, 2026, 7:18:41 AM CST)
+text:
+For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP
+
+id: 117802259126737635
+address: https://truthsocial.com/@realDonaldTrump/117802259126737635
+time: 2026-12-17T15:03:43.100Z UTC (Dec. 17, 2026, 9:03:43 AM CST)
+text:
+The Epstein Bill, which I had to veto in order to protect our system of Government and Justice, is patently UNCONSTITUTIONAL. The Bill would allow highly political State and local prosecutors, DAs, and even other unnamed “State and local officials,” to prosecute Federal Officials (including Senators and Congressmen!) simply for doing their jobs, and thus ruining their lives. That is a complete and total violation of the Constitution, including the Supremacy Clause, Due Process, and Separation of Powers. This Bill, as written, is an unconstitutional disaster, and I could not approve it, because it is my solemn duty to “preserve, protect, and defend the Constitution of the United States,” as I have truthfully and accurately stated in my Oath of Office during both of my Inaugurations. Why should Federal Officials and Officers allow themselves to be the subject of weaponized, unconstitutional, and political Witch Hunts, prosecutions, and ridicule from State and local prosecutors and politicians, which has never been allowed in the History of our Country before, and certainly should not be allowed now. As I have stated on numerous occasions and, despite the fact that millions of pages of documents have already been released by the Department of Justice during my Administration (but not by the Biden Administration), and are on full view, I would have no problem signing a Constitutional, appropriate, and proper Bill. Thank you for your attention to this matter. President DONALD J. TRUMP
+
+id: 117807239310318457
+address: https://truthsocial.com/@realDonaldTrump/117807239310318457
+time: 2026-12-18T12:10:14.671Z UTC (Dec. 18, 2026, 6:10:14 AM CST)
+text:
+Trump vetoes second Epstein records legislation, calls it unconstitutional: https://justthenews.com/politics-policy/all-things-trump/down-wire-trump-vetos-unconstitutional-epstein-files-transparency

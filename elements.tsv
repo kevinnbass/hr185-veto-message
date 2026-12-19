@@ -1,0 +1,87 @@
+card	element	kind	text	quotation	source	page_or_section	start	end	font	size	color	x0	y0	x1	y1
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e1	kicker	THE VETO OF H.R. 185 · THE PRESIDENT'S MESSAGE OF DEC. 16, 2026						b	70	#77736a	135	115	2400	176
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e2	card number	1 / 4						b	70	#4a4843	2737	113	2865	174
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e3	headline	The Epstein files veto: five constitutional objections, and the bill the President says will be signed						h	106	#141413	135	276	2779	495
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e4	page label	The signed message, page 3						b	70	#77736a	135	1075	1039	1140
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e5	column head	H.R. 185, ENROLLED BILL						b	70	#77736a	135	1197	930	1258
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e6	column head	WHAT THE MESSAGE OBJECTS						b	70	#77736a	1555	1197	2591	1249
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e7	row label	1. Sec. 2(b)						x	72	#141413	135	1308	485	1373
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e8	quotation	"The Attorney General of the United States may not invoke any common law privilege"	B1a	enrolled bill	Sec. 2(b)	17414	17495	r	72	#141413	135	1310	1296	1544
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e9	quotation	"Congress cannot use legislation to abrogate the President's authority to control"	a1	message	3	4567	4647	r	72	#141413	1555	1310	2689	1530
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e10	gap	...						r	72	#141413	1818	1521	1865	1530
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e11	quotation	"confidential Executive Branch information"	a2	message	3	4684	4725	r	72	#141413	1555	1477	2831	1613
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e12	page label	p. 3						b	70	#77736a	1951	1561	2066	1626
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e13	row label	2. Sec. 4(d)						x	72	#141413	135	1678	505	1743
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e14	quotation	"shall make available to such attorney general of a State"	B2a	enrolled bill	Sec. 4(d)	9639	9695	r	72	#141413	135	1681	1243	1830
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e15	gap	...						r	72	#141413	1170	1807	1217	1816
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e16	quotation	"for full, unredacted review any such classified record"	B2b	enrolled bill	Sec. 4(d)	9750	9804	r	72	#141413	135	1763	1348	1982
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e17	quotation	"Congress cannot require the Executive Branch to share classified documents with people who do not have the necessary security clearances"	b	message	4	5266	5402	r	72	#141413	1555	1680	2794	1996
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e18	page label	p. 4						b	70	#77736a	2544	1930	2661	1995
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e19	row label	3. Sec. 4(a)(3)						x	72	#141413	135	2047	595	2112
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e20	quotation	"a State"	B3a	enrolled bill	Sec. 4(a)(3)	2252	2259	r	72	#141413	610	2049	885	2103
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e21	gap	...						r	72	#141413	903	2094	950	2103
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e22	quotation	"shall be considered to have been harmed if the State"	B3b	enrolled bill	Sec. 4(a)(3)	2327	2379	r	72	#141413	135	2050	1334	2268
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e23	gap	...						r	72	#141413	344	2259	391	2268
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e24	quotation	"have experienced harm"	B3c	enrolled bill	Sec. 4(a)(3)	2450	2471	r	72	#141413	409	2215	1194	2282
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e25	quotation	"purporting to give standing to sue in Federal Court to State and local officials, who do not have standing under our Constitution"	c	message	4	5772	5901	r	72	#141413	1555	2050	2811	2351
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e26	page label	p. 4						b	70	#77736a	1980	2299	2097	2364
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e27	row label	4. Sec. 4(a)(1)						x	72	#141413	135	2416	580	2481
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e28	quotation	"The attorney general of a State"	B4a	enrolled bill	Sec. 4(a)(1)	999	1030	r	72	#141413	135	2419	1348	2555
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e29	gap	...						r	72	#141413	399	2546	446	2555
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e30	quotation	"may bring an action"	B4b	enrolled bill	Sec. 4(a)(1)	1087	1106	r	72	#141413	465	2502	1133	2569
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e31	gap	...						r	72	#141413	1150	2546	1197	2555
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e32	quotation	"against the Attorney General of the United States"	B4c	enrolled bill	Sec. 4(a)(1)	1213	1262	r	72	#141413	135	2584	1249	2720
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e33	quotation	"wrongly allows State officials to supervise Federal Officials in carrying out Federal Law"	d	message	4	6352	6441	r	72	#141413	1555	2418	2837	2638
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e34	page label	p. 4						b	70	#77736a	1981	2586	2098	2651
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e35	row label	5. Sec. 4(f)						x	72	#141413	135	2785	488	2850
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e36	quotation	"Any officer or employee of the Department of Justice"	B5a	enrolled bill	Sec. 4(f)	13518	13570	r	72	#141413	135	2788	1345	2938
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e37	gap	...						r	72	#141413	995	2915	1042	2924
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e38	quotation	"who conceals"	B5b	enrolled bill	Sec. 4(f)	13755	13767	r	72	#141413	135	2871	1222	3007
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e39	gap	...						r	72	#141413	459	2998	506	3007
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e40	quotation	"withholds"	B5c	enrolled bill	Sec. 4(f)	13810	13819	r	72	#141413	525	2954	881	3007
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e41	gap	...						r	72	#141413	899	2998	946	3007
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e42	quotation	"shall be fined or imprisoned"	B5d	enrolled bill	Sec. 4(f)	14033	14061	r	72	#141413	135	2954	1228	3104
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e43	quotation	"an attempt to make it a crime"	e1	message	5	7027	7056	r	72	#141413	1555	2788	2518	2855
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e44	gap	...						r	72	#141413	2536	2832	2583	2841
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e45	quotation	"for Department of Justice and FBI officials to do their jobs and protect victims"	e2	message	5	7096	7176	r	72	#141413	1555	2788	2841	3021
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e46	page label	p. 5						b	70	#77736a	2599	2955	2712	3020
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e47	row label	What the President says will be signed:						x	72	#9a3e20	185	3159	1476	3226
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e48	quotation	"if Congress sends me a Constitutional Bill where there's no liability for innocent prosecutors, agents, and people who had nothing to do with Epstein"	if	message	5	7454	7603	r	72	#141413	185	3158	2814	3392
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e49	gap	...						r	72	#141413	1041	3369	1088	3378
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e50	quotation	"I will gladly sign it."	sign	message	5	7716	7738	x	72	#9a3e20	1106	3325	1764	3392
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e51	page label	p. 5						b	70	#77736a	1779	3326	1892	3391
+card_1_the_bill_and_the_objections	card_1_the_bill_and_the_objections.e52	source	Source: the President's message to the House of Representatives returning H.R. 185, The White House, Dec. 16, 2026 (signed copy, page numbers as printed). The bill's words: H.R. 185, enrolled bill, Government Publishing Office.						r	70	#77736a	135	3454	2849	3688
+card_2_what_he_will_sign	card_2_what_he_will_sign.e1	kicker	THE VETO OF H.R. 185 · THE PRESIDENT'S MESSAGE OF DEC. 16, 2026						b	70	#77736a	135	115	2400	176
+card_2_what_he_will_sign	card_2_what_he_will_sign.e2	card number	2 / 4						b	70	#4a4843	2723	113	2865	174
+card_2_what_he_will_sign	card_2_what_he_will_sign.e3	headline quotation	"I will gladly sign it."	sign	message	5	7716	7738	h	106	#9a3e20	135	277	1153	383
+card_2_what_he_will_sign	card_2_what_he_will_sign.e4	headline	What the Epstein files veto asks of a new bill						h	106	#141413	135	277	2780	472
+card_2_what_he_will_sign	card_2_what_he_will_sign.e5	page label	The signed message, page 5						b	70	#77736a	135	2071	1037	2136
+card_2_what_he_will_sign	card_2_what_he_will_sign.e6	quotation	"a Constitutional Bill"	l1	message	5	7475	7496	x	78	#141413	215	2192	986	2251
+card_2_what_he_will_sign	card_2_what_he_will_sign.e7	quotation	"no liability for innocent prosecutors, agents, and people who had nothing to do with Epstein"	l2	message	5	7511	7603	r	78	#141413	215	2317	2780	2479
+card_2_what_he_will_sign	card_2_what_he_will_sign.e8	quotation	"so that they can continue to protect sensitive victim and witness information"	l3	message	5	7637	7714	r	78	#141413	215	2530	2836	2603
+card_2_what_he_will_sign	card_2_what_he_will_sign.e9	quotation	"We do want special attention paid to Reid Hoffman, Bill Clinton, Hillary Clinton, and Larry Summers, specifically regarding their relationship with Epstein."	l4	message	5	7739	7895	r	78	#141413	215	2654	2647	2906
+card_2_what_he_will_sign	card_2_what_he_will_sign.e10	column head	THE NEXT DAY: THE WHITE HOUSE'S FACT SHEET, DEC. 17, 2026						b	70	#9a3e20	135	2955	2225	3016
+card_2_what_he_will_sign	card_2_what_he_will_sign.e11	page label	The White House, fact sheet, Dec. 17, 2026 (web page)						b	70	#77736a	135	3624	1842	3692
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e1	kicker	THE VETO OF H.R. 185 · THE PRESIDENT'S MESSAGE OF DEC. 16, 2026						b	70	#77736a	135	115	2400	176
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e2	card number	3 / 4						b	70	#4a4843	2721	113	2865	174
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e3	headline	What the Epstein files veto says Congress cannot do						h	106	#141413	133	276	2750	383
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e4	row label	1. Confidential records						x	78	#9a3e20	135	418	934	477
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e5	page label	page 3						b	70	#77736a	951	425	1169	490
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e6	quotation	"Congress cannot use legislation to abrogate the President's authority to control the dissemination and disclosure of confidential Executive Branch information"	a	message	3	4567	4725	r	78	#141413	135	513	2831	662
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e7	row label	2. Classified files						x	78	#9a3e20	135	1272	741	1331
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e8	page label	page 4						b	70	#77736a	758	1279	978	1344
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e9	quotation	"under Article II of the Constitution, Congress cannot require the Executive Branch to share classified documents with people who do not have the necessary security clearances"	b_long	message	4	5228	5402	r	78	#141413	135	1367	2649	1622
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e10	row label	3. Standing to sue						x	78	#9a3e20	135	2380	780	2454
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e11	page label	page 4						b	70	#77736a	796	2387	1016	2452
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e12	quotation	"exceeds Congress's authority by purporting to give standing to sue in Federal Court to State and local officials, who do not have standing under our Constitution"	c_long	message	4	5740	5901	r	78	#141413	135	2475	2771	2715
+card_3_the_objections_on_the_signed_pages_a	card_3_the_objections_on_the_signed_pages_a.e13	source	Source: the President's message to the House of Representatives returning H.R. 185, The White House, Dec. 16, 2026 (signed copy, page numbers as printed).						r	70	#77736a	135	3524	2823	3674
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e1	kicker	THE VETO OF H.R. 185 · THE PRESIDENT'S MESSAGE OF DEC. 16, 2026						b	70	#77736a	135	115	2400	176
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e2	card number	4 / 4						b	70	#4a4843	2719	113	2865	174
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e3	headline	The Epstein files veto objects to State officials over Federal Officials, and to criminal penalties						h	106	#141413	135	276	2689	493
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e4	row label	4. State officials' role						x	78	#9a3e20	135	561	886	620
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e5	page label	page 4						b	70	#77736a	902	568	1122	633
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e6	quotation	"this unlawful bill wrongly allows State officials to supervise Federal Officials in carrying out Federal Law. See Sec. 4(a). That violates our Constitution, including the all-important Supremacy Clause."	d_long	message	4	6333	6535	r	78	#141413	135	655	2828	911
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e7	row label	5. Criminal penalties						x	78	#9a3e20	135	1699	863	1773
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e8	page label	page 5						b	70	#77736a	879	1706	1096	1771
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e9	quotation	"an attempt to make it a crime, punishable by fines and imprisonment, for Department of Justice and FBI officials to do their jobs and protect victims — and it undoes the protections that victims expect, and have a due process right to, under our Constitution and the Law as it stands."	e_long	message	5	7027	7311	r	78	#141413	135	1794	2793	2135
+card_4_the_objections_on_the_signed_pages_b	card_4_the_objections_on_the_signed_pages_b.e10	source	Source: the President's message to the House of Representatives returning H.R. 185, The White House, Dec. 16, 2026 (signed copy, page numbers as printed).						r	70	#77736a	135	3452	2823	3602

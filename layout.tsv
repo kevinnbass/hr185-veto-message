@@ -1,0 +1,81 @@
+card	kind	x0	y0	x1	y1	color	detail
+card_1_the_bill_and_the_objections	rule	135	214	2865	218	#e1dcd0	
+card_1_the_bill_and_the_objections	panel	0	515	3000	1043	#eeebe2	
+card_1_the_bill_and_the_objections	crop	50	539	2950	1019		c1_fourth scale=2.194
+card_1_the_bill_and_the_objections	underline	296	660	2919	668	#c96442	c1_fourth
+card_1_the_bill_and_the_objections	underline	72	824	2380	832	#c96442	c1_fourth
+card_1_the_bill_and_the_objections	underline	70	991	848	999	#c96442	c1_fourth
+card_1_the_bill_and_the_objections	rule	135	1161	2865	1165	#e1dcd0	
+card_1_the_bill_and_the_objections	rule	135	1275	2865	1279	#e1dcd0	
+card_1_the_bill_and_the_objections	arrow	1400	1337	1484	1345	#77736a	
+card_1_the_bill_and_the_objections	rule	135	1644	2865	1648	#e1dcd0	
+card_1_the_bill_and_the_objections	arrow	1400	1706	1484	1714	#77736a	
+card_1_the_bill_and_the_objections	rule	135	2013	2865	2017	#e1dcd0	
+card_1_the_bill_and_the_objections	arrow	1400	2075	1484	2083	#77736a	
+card_1_the_bill_and_the_objections	rule	135	2383	2865	2387	#e1dcd0	
+card_1_the_bill_and_the_objections	arrow	1400	2445	1484	2453	#77736a	
+card_1_the_bill_and_the_objections	rule	135	2752	2865	2756	#e1dcd0	
+card_1_the_bill_and_the_objections	arrow	1400	2814	1484	2822	#77736a	
+card_1_the_bill_and_the_objections	rule	135	3121	2865	3125	#e1dcd0	
+card_1_the_bill_and_the_objections	accent bar	135	3147	155	3387	#c96442	
+card_1_the_bill_and_the_objections	rule	135	3405	2865	3409	#e1dcd0	
+card_2_what_he_will_sign	rule	135	214	2865	218	#e1dcd0	
+card_2_what_he_will_sign	panel	0	515	3000	2042	#eeebe2	
+card_2_what_he_will_sign	crop	50	539	2950	2018		c3_sign scale=2.194
+card_2_what_he_will_sign	underline	340	829	2873	837	#c96442	c3_sign
+card_2_what_he_will_sign	underline	68	995	2827	1003	#c96442	c3_sign
+card_2_what_he_will_sign	underline	68	1160	2915	1168	#c96442	c3_sign
+card_2_what_he_will_sign	underline	72	1324	2652	1332	#c96442	c3_sign
+card_2_what_he_will_sign	underline	68	1493	2871	1501	#c96442	c3_sign
+card_2_what_he_will_sign	underline	70	1660	2873	1668	#c96442	c3_sign
+card_2_what_he_will_sign	underline	70	1827	2783	1835	#c96442	c3_sign
+card_2_what_he_will_sign	underline	68	1989	669	1997	#c96442	c3_sign
+card_2_what_he_will_sign	rule	135	2158	2865	2162	#e1dcd0	
+card_2_what_he_will_sign	bullet	135	2204	163	2232	#c96442	
+card_2_what_he_will_sign	rule	135	2282	2865	2286	#e1dcd0	
+card_2_what_he_will_sign	bullet	135	2328	163	2356	#c96442	
+card_2_what_he_will_sign	rule	135	2495	2865	2499	#e1dcd0	
+card_2_what_he_will_sign	bullet	135	2541	163	2569	#c96442	
+card_2_what_he_will_sign	rule	135	2619	2865	2623	#e1dcd0	
+card_2_what_he_will_sign	bullet	135	2665	163	2693	#c96442	
+card_2_what_he_will_sign	rule	135	2922	2865	2926	#e1dcd0	
+card_2_what_he_will_sign	panel	0	3032	3000	3599	#eeebe2	
+card_2_what_he_will_sign	crop	50	3048	2950	3583		c2_factsheet scale=1.318 cap=48.8
+card_2_what_he_will_sign	underline	2195	3139	2850	3147	#c96442	c2_factsheet
+card_2_what_he_will_sign	underline	68	3248	2883	3256	#c96442	c2_factsheet
+card_2_what_he_will_sign	underline	72	3358	2793	3366	#c96442	c2_factsheet
+card_2_what_he_will_sign	underline	70	3467	2932	3475	#c96442	c2_factsheet
+card_2_what_he_will_sign	underline	68	3578	399	3586	#c96442	c2_factsheet
+card_3_the_objections_on_the_signed_pages_a	rule	135	214	2865	218	#e1dcd0	
+card_3_the_objections_on_the_signed_pages_a	panel	0	696	3000	1224	#eeebe2	
+card_3_the_objections_on_the_signed_pages_a	crop	50	720	2950	1200		c2_a scale=2.194
+card_3_the_objections_on_the_signed_pages_a	underline	291	841	2419	849	#c96442	c2_a
+card_3_the_objections_on_the_signed_pages_a	underline	74	1007	2518	1015	#c96442	c2_a
+card_3_the_objections_on_the_signed_pages_a	underline	74	1172	2564	1180	#c96442	c2_a
+card_3_the_objections_on_the_signed_pages_a	panel	0	1641	3000	2332	#eeebe2	
+card_3_the_objections_on_the_signed_pages_a	crop	50	1665	2950	2308		c2_b scale=2.194
+card_3_the_objections_on_the_signed_pages_a	underline	699	1786	2783	1794	#c96442	c2_b
+card_3_the_objections_on_the_signed_pages_a	underline	72	1950	2560	1958	#c96442	c2_b
+card_3_the_objections_on_the_signed_pages_a	underline	70	2117	2783	2125	#c96442	c2_b
+card_3_the_objections_on_the_signed_pages_a	underline	72	2279	537	2287	#c96442	c2_b
+card_3_the_objections_on_the_signed_pages_a	panel	0	2749	3000	3444	#eeebe2	
+card_3_the_objections_on_the_signed_pages_a	crop	50	2773	2950	3420		c2_c scale=2.194
+card_3_the_objections_on_the_signed_pages_a	underline	921	2896	2825	2904	#c96442	c2_c
+card_3_the_objections_on_the_signed_pages_a	underline	72	3058	2739	3066	#c96442	c2_c
+card_3_the_objections_on_the_signed_pages_a	underline	74	3225	2698	3233	#c96442	c2_c
+card_3_the_objections_on_the_signed_pages_a	rule	135	3476	2865	3480	#e1dcd0	
+card_4_the_objections_on_the_signed_pages_b	rule	135	214	2865	218	#e1dcd0	
+card_4_the_objections_on_the_signed_pages_b	panel	0	942	3000	1639	#eeebe2	
+card_4_the_objections_on_the_signed_pages_b	crop	50	966	2950	1615		c2b_d scale=2.194
+card_4_the_objections_on_the_signed_pages_b	underline	741	1089	2511	1097	#c96442	c2b_d
+card_4_the_objections_on_the_signed_pages_b	underline	74	1258	2608	1266	#c96442	c2b_d
+card_4_the_objections_on_the_signed_pages_b	underline	79	1418	2748	1426	#c96442	c2b_d
+card_4_the_objections_on_the_signed_pages_b	underline	76	1587	2116	1595	#c96442	c2b_d
+card_4_the_objections_on_the_signed_pages_b	panel	0	2172	3000	3359	#eeebe2	
+card_4_the_objections_on_the_signed_pages_b	crop	50	2196	2950	3335		c2b_e scale=2.194
+card_4_the_objections_on_the_signed_pages_b	underline	969	2486	2827	2494	#c96442	c2b_e
+card_4_the_objections_on_the_signed_pages_b	underline	65	2654	2779	2662	#c96442	c2b_e
+card_4_the_objections_on_the_signed_pages_b	underline	68	2817	2871	2825	#c96442	c2b_e
+card_4_the_objections_on_the_signed_pages_b	underline	68	2981	2735	2989	#c96442	c2b_e
+card_4_the_objections_on_the_signed_pages_b	underline	70	3141	2693	3149	#c96442	c2b_e
+card_4_the_objections_on_the_signed_pages_b	rule	135	3403	2865	3407	#e1dcd0	

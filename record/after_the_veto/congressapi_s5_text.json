@@ -1,0 +1,91 @@
+{
+    "pagination": {
+        "count": 4
+    },
+    "request": {
+        "billNumber": "5",
+        "billType": "s",
+        "billUrl": "https://api.congress.gov/v3/bill/119/s/5?format=json",
+        "congress": "119",
+        "contentType": "application/json",
+        "format": "json"
+    },
+    "textVersions": [
+        {
+            "date": null,
+            "formats": [
+                {
+                    "type": "Formatted Text",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5enr.htm"
+                },
+                {
+                    "type": "PDF",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5enr.pdf"
+                },
+                {
+                    "type": "United States Legislative Markup",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5enr_uslm.xml"
+                },
+                {
+                    "type": "Formatted XML",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5enr.xml"
+                }
+            ],
+            "type": "Enrolled Bill"
+        },
+        {
+            "date": "2025-01-20T05:00:00Z",
+            "formats": [
+                {
+                    "type": "Formatted Text",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5es.htm"
+                },
+                {
+                    "type": "PDF",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5es.pdf"
+                },
+                {
+                    "type": "Formatted XML",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5es.xml"
+                }
+            ],
+            "type": "Engrossed in Senate"
+        },
+        {
+            "date": "2025-01-07T05:00:00Z",
+            "formats": [
+                {
+                    "type": "Formatted Text",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5pcs.htm"
+                },
+                {
+                    "type": "PDF",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5pcs.pdf"
+                },
+                {
+                    "type": "Formatted XML",
+                    "url": "https://www.congress.gov/119/bills/s5/BILLS-119s5pcs.xml"
+                }
+            ],
+            "type": "Placed on Calendar Senate"
+        },
+        {
+            "date": "2025-01-30T04:59:59Z",
+            "formats": [
+                {
+                    "type": "Formatted Text",
+                    "url": "https://www.congress.gov/119/plaws/publ1/PLAW-119publ1.htm"
+                },
+                {
+                    "type": "United States Legislative Markup",
+                    "url": "https://www.congress.gov/119/plaws/publ1/PLAW-119publ1_uslm.xml"
+                },
+                {
+                    "type": "PDF",
+                    "url": "https://www.congress.gov/119/plaws/publ1/PLAW-119publ1.pdf"
+                }
+            ],
+            "type": "Public Law"
+        }
+    ]
+}

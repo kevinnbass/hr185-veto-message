@@ -1,0 +1,12 @@
+Outlet: CNBC
+Headline: Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge
+By: Kevin Breuninger, Jenny Lee
+Date: Published Thu, Dec 17 2026 2:29 AM EST; updated Thu, Dec 17 2026 2:15 PM EST (as the page prints them)
+Address: https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html
+Read: 2026-12-19T02:22:29Z (Dec. 18, 2026, 8:22 PM US Central)
+sha256 of the whole saved copy: 520525773f8b274693a55499afb6b5312975b3ec213d7f1f9249c41a01f7f06a
+
+Excerpts only: the passages this entry quotes, each with the sentence before and after it. The whole article is at the address above.
+
+The outcome is a resounding bipartisan rebuke of the president from Congress, both chambers of which are led by Republicans.
+The House on Thursday morning voted 415-5 to override Trump's veto. A few hours later, the Senate voted 98-1 to do the same. It takes two-thirds of both chambers to override a veto.

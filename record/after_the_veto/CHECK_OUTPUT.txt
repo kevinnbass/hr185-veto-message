@@ -1,0 +1,35 @@
+command (from the tree's top folder): python3 -I record/after_the_veto/check_override.py record/after_the_veto/OVERRIDE.tsv
+run_utc: 2026-12-19T02:39:32Z
+FOUND	row 1	29 words	PLAW-119publ1.htm	The attorney general of a State, or other authorized State officer, alleging a violation o
+FOUND	row 2	16 words	PLAW-119publ1.htm	shall have standing to bring an action against the Attorney General or Secretary of Homela
+FOUND	row 3	14 words	PLAW-119publ1.htm	in an appropriate district court of the United States to obtain appropriate injunctive rel
+FOUND	row 4	30 words	../veto_message_body_from_the_html.txt	Never before in our Nation’s History has Congress passed a law allowing 50 State attorneys
+FOUND	row 5	27 words	../h_r_185_enrolled_bill.txt	The attorney general of a State, a district attorney, or other authorized State officer ma
+FOUND	row 6	3 words	congressapi_hr185_actions.json	Vetoed by President.
+FOUND	row 7	30 words	truthsocial_api_trump_statuses__excerpts.txt	The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitut
+FOUND	row 8	21 words	truthsocial_api_trump_statuses__excerpts.txt	The Epstein Bill, which I had to veto in order to protect our system of Government and Jus
+FOUND	row 9	15 words	x_posts__quoted_words.txt	President Trump says he will veto the Epstein Files Transparency Act II “again and again”
+FOUND	row 10	21 words	clerk_votes_2026379.html	Dec 17, 2026, 10:46 AM | 119th Congress, 2nd Session Vote Question: Passage, Objections of
+FOUND	row 11	10 words	clerk_votes_2026379.html	VOTES yea: 415 nay: 5 present: 0 not voting: 12
+FOUND	row 12	14 words	congressapi_hr185_actions.json	Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).
+FOUND	row 13	19 words	senate_vote_119_2_00316.xml	Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the 
+FOUND	row 14	6 words	senate_vote_119_2_00316.xml	Veto Overridden (98-1, 2/3 majority required)
+FOUND	row 15	14 words	congressapi_hr185_actions.json	Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.
+FOUND	row 16	5 words	congressapi_hr185_actions.json	Became Public Law No: 119-164.
+FOUND	row 17	8 words	yahoo_news_stableford_bebernes_override_140647847__excerpts.txt	Blanche said before the override votes were taken
+FOUND	row 18	25 words	msnow_doj_intends_to_fight_epstein_law__excerpts.txt	There’s parts of the statute that we’re going to have to fight in court because we have an
+FOUND	row 19	22 words	msnow_doj_intends_to_fight_epstein_law__excerpts.txt	In a roundtable with reporters at the DOJ, Blanche said the law makes prosecutors and FBI 
+FOUND	row 20	18 words	cnn_20261217_veto_override_trump_epstein_bill__excerpts.txt	Blanche said Thursday that the Justice Department was prepared to challenge parts of the n
+FOUND	row 21	23 words	cnn_20261217_veto_override_trump_epstein_bill__excerpts.txt	The Department of Justice is committed to transparency and complied with the Epstein Files
+FOUND	row 22	18 words	cnn_20261217_veto_override_trump_epstein_bill__excerpts.txt	Shortly after Congress acted, survivors of Epstein’s abuse filed a class action lawsuit ag
+FOUND	row 23	21 words	cnn_20261217_veto_override_trump_epstein_bill__excerpts.txt	The House approved the veto override, 415 to 5, sending it to the Senate, which voted soon
+FOUND	row 24	23 words	cnbc_20261217_trump_vetoes_epstein_files_bill__excerpts.txt	The House on Thursday morning voted 415-5 to override Trump's veto. A few hours later, the
+FOUND	row 25	10 words	x_posts__quoted_words.txt	Trump's henchman-turned-AG is vowing to fight the law in court.
+FOUND	row 26	20 words	x_posts__quoted_words.txt	as we promptly did today in a vote of 415-5 in the House and 98-1 in the Senate—it became 
+FOUND	row 27	23 words	x_posts__quoted_words.txt	The enforcement mechanism they’re incorrectly calling unconstitutional was actually copied
+FOUND	row 28	9 words	truthsocial_api_trump_statuses__excerpts.txt	Trump vetoes second Epstein records legislation, calls it unconstitutional:
+FOUND	row 29	23 words	whitehouse_news.html	President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights Fact Sheets D
+FOUND	row 30	19 words	x_posts__quoted_words.txt	Epstein Files Transparency Act II became Public Law 119-164 in spite of an attempted veto 
+NOT FOUND	planted	14 words	cnn_20261217_veto_override_trump_epstein_bill__excerpts.txt	Blanche said the Justice Department will comply with every part of the new law
+SUMMARY: 30 quotations checked, 0 problems; planted control reported NOT FOUND (control works)
+exit_code: 0

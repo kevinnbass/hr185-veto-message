@@ -1,0 +1,35 @@
+quotation	source	page_or_section	start	end	words	cards
+fourth	message	3	4191	4319	Fourth, and most importantly for our system of Justice and Government, this legislation, H.R. 185, is patently UNCONSTITUTIONAL.	card_1_the_bill_and_the_objections
+a	message	3	4567	4725	Congress cannot use legislation to abrogate the President's authority to control the dissemination and disclosure of confidential Executive Branch information	card_3_the_objections_on_the_signed_pages_a
+b	message	4	5266	5402	Congress cannot require the Executive Branch to share classified documents with people who do not have the necessary security clearances	card_1_the_bill_and_the_objections
+b_long	message	4	5228	5402	under Article II of the Constitution, Congress cannot require the Executive Branch to share classified documents with people who do not have the necessary security clearances	card_3_the_objections_on_the_signed_pages_a
+c_long	message	4	5740	5901	exceeds Congress's authority by purporting to give standing to sue in Federal Court to State and local officials, who do not have standing under our Constitution	card_3_the_objections_on_the_signed_pages_a
+d_long	message	4	6333	6535	this unlawful bill wrongly allows State officials to supervise Federal Officials in carrying out Federal Law. See Sec. 4(a). That violates our Constitution, including the all-important Supremacy Clause.	card_4_the_objections_on_the_signed_pages_b
+e_long	message	5	7027	7311	an attempt to make it a crime, punishable by fines and imprisonment, for Department of Justice and FBI officials to do their jobs and protect victims — and it undoes the protections that victims expect, and have a due process right to, under our Constitution and the Law as it stands.	card_4_the_objections_on_the_signed_pages_b
+if	message	5	7454	7603	if Congress sends me a Constitutional Bill where there's no liability for innocent prosecutors, agents, and people who had nothing to do with Epstein	card_1_the_bill_and_the_objections
+sign	message	5	7716	7738	I will gladly sign it.	card_1_the_bill_and_the_objections,card_2_what_he_will_sign
+whole	message	5	7454	7895	if Congress sends me a Constitutional Bill where there's no liability for innocent prosecutors, agents, and people who had nothing to do with Epstein, and don't even know who he was, so that they can continue to protect sensitive victim and witness information, I will gladly sign it. We do want special attention paid to Reid Hoffman, Bill Clinton, Hillary Clinton, and Larry Summers, specifically regarding their relationship with Epstein.	card_2_what_he_will_sign
+l1	message	5	7475	7496	a Constitutional Bill	card_2_what_he_will_sign
+l2	message	5	7511	7603	no liability for innocent prosecutors, agents, and people who had nothing to do with Epstein	card_2_what_he_will_sign
+l3	message	5	7637	7714	so that they can continue to protect sensitive victim and witness information	card_2_what_he_will_sign
+l4	message	5	7739	7895	We do want special attention paid to Reid Hoffman, Bill Clinton, Hillary Clinton, and Larry Summers, specifically regarding their relationship with Epstein.	card_2_what_he_will_sign
+fs	fact sheet	fact sheet	3316	3607	Within 60 days, DOJ would be required to use subpoenas and other investigative tools to collect Epstein- and Maxwell-related records from named persons of interest and organizations, including William J. Clinton, the Clinton Global Foundation, Reid Hoffman, MIT Media Lab, and Larry Summers.	card_2_what_he_will_sign
+B1a	enrolled bill	Sec. 2(b)	17414	17495	The Attorney General of the United States may not invoke any common law privilege	card_1_the_bill_and_the_objections
+B2a	enrolled bill	Sec. 4(d)	9639	9695	shall make available to such attorney general of a State	card_1_the_bill_and_the_objections
+B2b	enrolled bill	Sec. 4(d)	9750	9804	for full, unredacted review any such classified record	card_1_the_bill_and_the_objections
+B3a	enrolled bill	Sec. 4(a)(3)	2252	2259	a State	card_1_the_bill_and_the_objections
+B3b	enrolled bill	Sec. 4(a)(3)	2327	2379	shall be considered to have been harmed if the State	card_1_the_bill_and_the_objections
+B3c	enrolled bill	Sec. 4(a)(3)	2450	2471	have experienced harm	card_1_the_bill_and_the_objections
+B4a	enrolled bill	Sec. 4(a)(1)	999	1030	The attorney general of a State	card_1_the_bill_and_the_objections
+B4b	enrolled bill	Sec. 4(a)(1)	1087	1106	may bring an action	card_1_the_bill_and_the_objections
+B4c	enrolled bill	Sec. 4(a)(1)	1213	1262	against the Attorney General of the United States	card_1_the_bill_and_the_objections
+B5a	enrolled bill	Sec. 4(f)	13518	13570	Any officer or employee of the Department of Justice	card_1_the_bill_and_the_objections
+B5b	enrolled bill	Sec. 4(f)	13755	13767	who conceals	card_1_the_bill_and_the_objections
+B5c	enrolled bill	Sec. 4(f)	13810	13819	withholds	card_1_the_bill_and_the_objections
+B5d	enrolled bill	Sec. 4(f)	14033	14061	shall be fined or imprisoned	card_1_the_bill_and_the_objections
+a1	message	3	4567	4647	Congress cannot use legislation to abrogate the President's authority to control	card_1_the_bill_and_the_objections
+a2	message	3	4684	4725	confidential Executive Branch information	card_1_the_bill_and_the_objections
+c	message	4	5772	5901	purporting to give standing to sue in Federal Court to State and local officials, who do not have standing under our Constitution	card_1_the_bill_and_the_objections
+d	message	4	6352	6441	wrongly allows State officials to supervise Federal Officials in carrying out Federal Law	card_1_the_bill_and_the_objections
+e1	message	5	7027	7056	an attempt to make it a crime	card_1_the_bill_and_the_objections
+e2	message	5	7096	7176	for Department of Justice and FBI officials to do their jobs and protect victims	card_1_the_bill_and_the_objections
